@@ -112,7 +112,13 @@ IV. TERM AND TERMINATION.
 	
 		ii. If Business Associate determines that such return or destruction is not feasible, extend the protections of this Agreement to such information and limit further uses and disclosures to those purposes that make the return or destruction of the PHI infeasible, in which case Business Associate’s obligations under this Section shall survive the termination of this Agreement.
 
-V. MISCELLANEOUS.  
+V. LIMITATION OF LIABILITY.
+
+	a. “Annual Fees” means the greater of (a) the fees paid or payable by Covered Entity to Business Associate under the Service Agreement in the twelve (12) months before the event giving rise to the claim, and (b) twelve (12) times the fees payable for the monthly billing period in which that event occurred or, for a plan billed annually, the annual fee for the term in effect when that event occurred.
+
+	b. IN NO EVENT WILL EITHER PARTY’S TOTAL LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT AND THE SERVICE AGREEMENT, TAKEN TOGETHER, WHETHER ARISING OUT OF OR RELATED TO BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), UNDER ANY INDEMNITY, OR OTHERWISE, EXCEED THE ANNUAL FEES, OR US$100 IF NO FEES ARE PAYABLE. THIS LIMIT DOES NOT APPLY TO COVERED ENTITY’S OBLIGATION TO PAY FEES OR TO ITS INDEMNITY UNDER THE SERVICE AGREEMENT.
+
+VI. MISCELLANEOUS.  
 
 	a. Amendment.  If any of the regulations promulgated under HIPAA or the HITECH Act are amended or interpreted in a manner that renders this Agreement inconsistent therewith, the parties shall amend this Agreement to the extent necessary to comply with such amendments or interpretations.
 	
